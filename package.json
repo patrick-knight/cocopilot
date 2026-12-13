@@ -36,7 +36,7 @@
     "dockerode": "^5.0.1",
     "eventsource": "^5.1.7",
     "express": "^5.3.0",
-    "helmet": "^8.3.0",
+    "helmet": "^9.0.0",
     "ink": "^8.0.0",
     "ink-select-input": "^6.2.0",
     "ink-spinner": "^5.0.0",
@@ -51,6 +51,8 @@
   },
   "devDependencies": {
     "@playwright/test": "^1.65.2",
+    "@swc/core": "^1.16.22",
+    "@swc/jest": "^0.2.39",
     "@tailwindcss/vite": "^4.3.5",
     "@types/cors": "^2.8.19",
     "@types/dockerode": "^4.0.2",
@@ -70,8 +72,6 @@
     "supertest": "^7.3.2",
     "tailwindcss": "^4.3.5",
     "test-exclude": "^8.0.0",
-    "@swc/core": "^1.16.22",
-    "@swc/jest": "^0.2.39",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
     "vite": "^8.4.1"
